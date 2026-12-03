@@ -1,0 +1,16 @@
+# International Markets | Mecklenburg County, NC
+
+This interactive web map explores the relationship between foreign-born populations and the distribution of international grocery markets across the greater Charlotte, North Carolina region. I grew up in Charlotte and fondly remember going to a lot of the markets featured in this map and I wanted to share my love for my city and its diversity through this project. This map provides a geographic perspective on cultural diversity by examining where foreign-born populations are concentrated and how international markets are distributed throughout the area.
+
+#### Code and Data Collection
+
+- **Libraries and Languages:** Leaflet, HTML, CSS, and JavaScript.
+- **Population Data:** I downloaded the 2024 American Community Survey (ACS) 5-Year Estimates from the [U.S. Census Bureau](https://data.census.gov/). I used Table B05006 (Place of Birth for the Foreign-Born Population) and Table B01003 (Total Population).
+- **Data Organization and Joins:** I used ArcGIS Pro to organize and prepare the Census data. I joined the foreign-born population and total population tables to the ZIP Code Tabulation Area (ZCTA) boundaries using their matching GEOID fields. After joining the tables, I calculated the percentage of foreign-born residents for each ZCTA using the foreign-born population divided by the total population, multiplied by 100. This calculated field, `f_b_pct`, was used to create the choropleth layer.
+- **Geographic Boundaries:** I downloaded the [2024 TIGER/Line ZCTA Shapefiles](https://www2.census.gov/geo/tiger/TIGER2024/ZCTA520/tl_2024_us_zcta520.zip) from the U.S. Census Bureau. Using ArcGIS Pro, I selected the ZIP Code Tabulation Areas intersecting Mecklenburg County and exported the selected features as a GeoJSON file for use in Leaflet.
+- **International Market Data:** I compiled and cleaned a CSV of international grocery markets throughout the greater Charlotte region, organizing store names, addresses, coordinates, and ethnic categories. The data I collected from [Yelp](https://www.yelp.com/search?find_desc=Ethnic+Grocery+Stores&find_loc=Charlotte%2C+NC&dd_referrer=) and Google Maps. I prepared the locations as a GeoJSON point layer, which was added to the web map with interactive popups containing additional store information.
+- **Web Map Development:** I used Leaflet to create the interactive map and organize the choropleth, international market points, and Mecklenburg County boundary into independently toggleable layers. I formatted my page layout using Bootstrap and added a descriptive pannel on the left hand side. I also added a legend for both of my data layers and placed it in the right bottom of the screen.  
+- **Basemap:** I used a Leaflet-compatible basemap from [Leaflet Providers](https://leaflet-extras.github.io/leaflet-providers/preview/).
+
+This project goes along with Liz Rothaus Bertrand's article, *[Charlotte's 20 Top International Markets, Including Some with Cafes and Food Courts](https://www.charlotteobserver.com/charlottefive/c5-food-drink/article308490755.html)*, published in the *Charlotte Observer* on May 6, 2025. The article highlights the variety of international markets throughout the Charlotte area and inspired me to explore their geographic distribution in relation to the region's cultural diversity.
+
