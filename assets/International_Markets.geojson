@@ -1,0 +1,693 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Charlotte Market International",
+        "Ethnic Group": "International",
+        "Address": "4740 Old Pineville Rd, Ste D, Charlotte, NC 28217",
+        "Description": "This international market offers a variety of fresh foods and unique ingredients. The aisles are organized by country for easy navigation. Dining and play places available."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.880071,
+          35.176404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Super G Mart Charlotte",
+        "Ethnic Group": "International",
+        "Address": "7323 E Independence Blvd, Charlotte, NC 28227",
+        "Description": "This international market offers an incredible variety of international foods, fresh produce, and hard-to-find ingredients from many different countries."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.737917,
+          35.162985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Anh Dao Sakura Oriental Market",
+        "Ethnic Group": "Asian",
+        "Address": "4325 S Blvd, Charlotte, NC 28209",
+        "Description": "You can experience a great variety of Asian food culture with a wide selection of fresh produce and good from most East Asian countries."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.875221,
+          35.184337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "International Grocery",
+        "Ethnic Group": "Eastern European",
+        "Address": "598 Indian Trail Rd S, Indian Trail, NC 28079",
+        "Description": "Small shop with a variety of Eastern European, Russian, Turkish, and Persian foods. Wonderful owner and low prices."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.678192,
+          35.069369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "A & A International Food",
+        "Ethnic Group": "Eastern European",
+        "Address": "1636 Sardis Rd N, Ste 110, Charlotte, NC 28270",
+        "Description": "This international store offers a wide selection of unique foods and ingredients from Eastern Europe, including fresh meats, cheeses, and pastries. Visitors also highlight the reasonable prices and the friendly, welcoming staff. They also mention the store is clean and well-maintained."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.736544,
+          35.138614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Hatoya Mart",
+        "Ethnic Group": "Japanese",
+        "Address": "605A N Polk St, Ste A&B, Pineville, NC 28134",
+        "Description": "This grocery store offers a wide variety of authentic Japanese foods, household goods, and books. People also highlight the reasonable prices and the welcoming, genuinely Japanese atmosphere. Guests mention the staff are friendly, polite, and helpful."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.885532,
+          35.09297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "ZYGMA European Groceries & Deli",
+        "Ethnic Group": "Eastern European",
+        "Address": "804 N Polk St, Pineville, NC 28134",
+        "Description": "This store offers a wide variety of authentic Polish and European foods, including delicious sausages, pierogi, and baked goods. People also highlight the reasonable prices and the store's clean and well-organized environment. Guests mention the staff are friendly, kind, and helpful."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.884376,
+          35.092576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Super G Mart Pineville",
+        "Ethnic Group": "International",
+        "Address": "10500 Centrum Pkwy, Pineville, NC 28134",
+        "Description": "This international supermarket offers a massive selection of international foods, including fresh produce, seafood, and specialty items from various countries. People also highlight the attached food court with diverse options and a bakery. Visitors appreciate the clean, organized store and helpful staff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.879119,
+          35.09067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Patel Brothers",
+        "Ethnic Group": "South Asian",
+        "Address": "8109 University City Blvd Ste A, Charlotte, NC 28213",
+        "Description": "This grocery store offers a wide variety of Indian food items, including fresh vegetables, fruits, and spices, and has a well-stocked cafe with delicious dishes like pani puri, samosas, and chai. Guests also highlight the reasonable prices, organized layout, and helpful staff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.751313,
+          35.294992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Indian Wholesale",
+        "Ethnic Group": "South Asian",
+        "Address": "8104 University City Blvd, Charlotte, NC 28213",
+        "Description": "This grocery store is praised for its wide variety of Indian groceries, quality meat, reasonable prices, clean environment, and friendly, helpful staff. Many customers specifically highlight the delicious biryani and non-veg thali available from the kitchen."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.748169,
+          35.292645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Asian Market",
+        "Ethnic Group": "Asian",
+        "Address": "4430 The Plaza, Charlotte, NC 28215",
+        "Description": "This Asian grocery store offers a wide variety of fresh seafood, produce, and authentic Asian ingredients, including live seafood and roasted duck. Customers highlight the reasonable prices and the fun, diverse selection of products. They also like the friendly and helpful staff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.779898,
+          35.249103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Sav Way Foods",
+        "Ethnic Group": "Hispanic/Latino",
+        "Address": "4459 Central Ave, Charlotte, NC 28205",
+        "Description": "This grocery store is praised for its wonderful selection of international food, fresh produce, and delicious tortas. Customers also highlight the good prices available."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.768041,
+          35.21418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "South African Food Shop",
+        "Ethnic Group": "South African",
+        "Address": "11229 E Independence Blvd, Ste H, Matthews, NC 28105",
+        "Description": "This shop offers a wide variety of authentic South African products, including delicious biltong, droewors, and boerewors. Visitors highlight the reasonable prices and the friendly, efficient staff who provide excellent service. They also appreciate the staff's helpful recommendations and the option for shipping."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.696518,
+          35.118742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "New Century Grocery and Food",
+        "Ethnic Group": "Asian",
+        "Address": "4500 N Tryon St, Charlotte, NC 28213",
+        "Description": "This store offers specialty Asian products and fresh produce representing many East and Southeast Asian countries."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.790982,
+          35.257909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "European Market",
+        "Ethnic Group": "European",
+        "Address": "9792 Charlotte Hwy, Indian Land, SC 29707",
+        "Description": "This European market offers a wonderful selection of fresh, high-quality European and Slavic products, including delicious homemade pierogi and a great deli selection."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.85487,
+          35.003015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Aladdin Market",
+        "Ethnic Group": "Middle Eastern/Halal",
+        "Address": "9789 Charlotte Hwy, Ste 300, Indian Land, SC 29707",
+        "Description": "Visitors say this market offers a wide variety of fresh, high-quality products, including dates, figs, olives, coffee, and pastrami, along with herbs and spices. They also highlight the reasonable prices and the clean store environment."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.856495,
+          35.004664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Mas Por Menos",
+        "Ethnic Group": "Hispanic/Latino",
+        "Address": "4805 South Blvd, Charlotte, NC 28217",
+        "Description": "This store includes a variety of Hispanic and Latino specialty items and produce. There is also a hot bar with fresh food cooked daily."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.875558,
+          35.173713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "La Unica Supermarket Charlotte",
+        "Ethnic Group": "Hispanic/Latino",
+        "Address": "5323 E Independence Blvd SUITE A-B, Charlotte, NC 28212",
+        "Description": "Visitors say this grocery store offers a wide variety of Latin American products, including fresh produce, a great meat counter, and delicious bakery items. They also highlight the excellent customer service and the clean, well-organized environment."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.759514,
+          35.211055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "X Mart Brazil A Brazilian Place",
+        "Ethnic Group": "Brazilian",
+        "Address": "7201 E Independence Blvd, Charlotte, NC 28227",
+        "Description": "This small store offers a variety of Brazilian goods with friendly and thoughtful staff to help you."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.739685,
+          35.164148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Gleiberman's Gourmet",
+        "Ethnic Group": "Israeli/Kosher",
+        "Address": "1816 Galleria Blvd, Ste G, Charlotte, NC 28270",
+        "Description": "Customers say this kosher grocery store offers a wide selection of frozen chicken and other items. They also highlight the helpful and generous staff who are willing to share their personal recipes."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.734181,
+          35.13757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Filipino Mart",
+        "Ethnic Group": "Filipino",
+        "Address": "10015 Weddington Rd, Concord, NC 28027",
+        "Description": "This small store holds a small selection of Filipino products, but no fresh cooked items or buffet."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.71137,
+          35.365155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Compare Foods Super Market",
+        "Ethnic Group": "International",
+        "Address": "818 E Arrowood Rd, Charlotte, NC 28217",
+        "Description": "This international market carries specialty items that cannot be found at a regular grocery store. People say there are a variety of fresh seafood and Hispanic/Latino items. There is also a food bar."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.878331,
+          35.135956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Yafa Halal Market",
+        "Ethnic Group": "Middle Eastern/Halal",
+        "Address": "10703 Park Rd, Ste C, Charlotte, NC 28210",
+        "Description": "People say this market offers a wide variety of fresh halal meats, including chicken, goat, and lamb, as well as authentic Middle Eastern and international products. Visitors also highlight the reasonable prices, clean and well-organized store, and friendly, helpful staff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.868116,
+          35.090701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "PePeRo",
+        "Ethnic Group": "Korean",
+        "Address": "10920 Monroe Rd, Matthews, NC 28105",
+        "Description": "This Korean grocery store offers a nice selection of authentic Korean fare, including kimchi, and a wide variety of Korean snacks, drinks, and goods. Guests highlight the reasonable prices, the family-friendly vibe, and the generous portions for the food bar."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.730067,
+          35.124831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Nile Ethiopian Restaurant & Grocery",
+        "Ethnic Group": "Ethiopian",
+        "Address": "3113 N Sharon Amity Rd, Charlotte, NC 28205",
+        "Description": "This store offers bulk dry Ethiopian goods with a delicious restaurant."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.760911,
+          35.202898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Zaytuna Halal Market",
+        "Ethnic Group": "Middle Eastern/Halal",
+        "Address": "10227 University City Blvd, Charlotte, NC 28213",
+        "Description": "Visitors say this market offers a wide selection of fresh halal meats, including goat, chicken, and beef, along with a variety of Middle Eastern groceries and specialty items. They also highlight the reasonable prices and the consistently clean and well-organized store."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.713483,
+          35.312882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Halal International",
+        "Ethnic Group": "Middle Eastern/Halal",
+        "Address": "3120 N Sharon Amity Rd, Charlotte, NC 28205",
+        "Description": "Visitors say this market offers a wide variety of fresh halal meats, groceries, and international products, including unique items not found elsewhere. They also highlight the store's clean and well-organized environment, along with reasonable prices."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.759807,
+          35.203145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Golden Elephant Asian Market",
+        "Ethnic Group": "Southeast Asian",
+        "Address": "434 Old Little Rock Rd, Charlotte, NC 28214",
+        "Description": "This Asian market is family owned with a good collection of spices, fresh produce, and affordable products."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.937624,
+          35.274191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Al-Salam Market & Deli",
+        "Ethnic Group": "Middle Eastern/Halal",
+        "Address": "10901 University City Blvd, Ste 104, Charlotte, NC 28213",
+        "Description": "This market is a great place to buy halal meat including lamb, chicken, and beef."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.702849,
+          35.314614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Sierra International Market",
+        "Ethnic Group": "African",
+        "Address": "1125 E Sugar Creek Rd, Charlotte, NC 28205",
+        "Description": "This store holds lots of Nigerian, Ghanaian, and Caribbean food products."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7872,
+          35.246742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "New Asia Market",
+        "Ethnic Group": "East Asian",
+        "Address": "4400 Potters Rd, Stallings, NC 28104",
+        "Description": "Visitors say this market offers a wide selection of Asian groceries, including fresh produce, seafood, and unique snacks, along with a popular food court and bakery. They also highlight the reasonable prices and helpful staff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.698332,
+          35.085513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "WOW Supermarket",
+        "Ethnic Group": "International",
+        "Address": "6407 South Blvd, Charlotte, NC 28217",
+        "Description": "This international supermarket offers fresh produce and specialty items from all over the world. They"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.875839,
+          35.147247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Bosna Market",
+        "Ethnic Group": "Balkan/European",
+        "Address": "2719 Central Ave, Charlotte, NC 28205",
+        "Description": "This market a family-run Balkan and European grocery store and casual cafe known for traditional Bosnian food and hard-to-find European imports."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.797052,
+          35.219294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Minos Imported foods Inc",
+        "Ethnic Group": "Greek",
+        "Address": "11016 Monroe Rd b, Matthews, NC 28105",
+        "Description": "This small hole-in-the-wall store has a great variety of authentic and delicious products from Greece."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.731876,
+          35.127306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Appetite European Food Market",
+        "Ethnic Group": "European",
+        "Address": "1544 Matthews-Mint Hill Rd F, Matthews, NC 28105",
+        "Description": "People say this store offers a wide selection of delicious, fresh European and homemade food, including pastries, crepes, and savory dishes. They also highlight the cozy and welcoming atmosphere, along with the friendly and attentive staff."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.697237,
+          35.12234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Halal International - University",
+        "Ethnic Group": "Middle Eastern/Halal",
+        "Address": "9630 University City Blvd J, Charlotte, NC 28213",
+        "Description": "Customers say this grocery store offers a wide variety of international groceries, including fresh halal meats, spices, and teas. They also highlight the clean and organized environment, as well as the fair prices."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.720986,
+          35.335619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Akachi International Food Market",
+        "Ethnic Group": "African",
+        "Address": "228 Eastway Dr, Charlotte, NC 28213",
+        "Description": "This African store carries various refrigerated or shelf stable products at good prices."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.780038,
+          35.28519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Phoxai asian market",
+        "Ethnic Group": "Asian",
+        "Address": "423B Bradford Dr, Charlotte, NC 28208",
+        "Description": "This small convenience store carries a variety of Asian foods and snacks. It is a great location close to the airport."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.903664,
+          35.282061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Latda Asian Food Market",
+        "Ethnic Group": "Asian",
+        "Address": "3403 Brookshire Blvd, Charlotte, NC 28216",
+        "Description": "Latda Asian Grocery Store has fresh produce and unique imported products. Visitors report that the store is well-organized and offers competitive pricing."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.877571,
+          35.285424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Suvidha International Market",
+        "Ethnic Group": "South Asian",
+        "Address": "10008 University City Blvd, Charlotte, NC 28213",
+        "Description": "People say this Indian grocery store offers a wide variety of products, including fresh vegetables and halal meats, and its kitchen serves delicious, authentic Indian food like biryani, samosas, and vada pav at reasonable prices."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.719643,
+          35.342575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Zola International Market",
+        "Ethnic Group": "African",
+        "Address": "1403a Eastway Dr, Charlotte, NC 28205",
+        "Description": "Zola offers a diverse shopping experience with unique international foods and products. People say the products are great quality and the staff are friendly."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.773888,
+          35.247161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Taste of Europe Gourmet Foods",
+        "Ethnic Group": "European",
+        "Address": "11926 Providence Rd W E2, Charlotte, NC 28277",
+        "Description": "People say this European market offers a wide and unique selection of fresh, authentic products, including delicious food, bakery items, and specialty meats. They also highlight the reasonable prices and the store's clean, well-organized, and beautifully decorated environment."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.863495,
+          35.045879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Supermercado Brasileiro Taste Of Brazil",
+        "Ethnic Group": "Brazilian",
+        "Address": "10915 Monroe Rd C, Matthews, NC 28105",
+        "Description": "This Brazilian market is an amazing place with the best options for traditional Brazilian food and snacks."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.728811,
+          35.129374
+        ]
+      }
+    }
+  ]
+}
